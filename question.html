@@ -1,0 +1,63 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>Kofo — A Question</title>
+      <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+      <div class="hearts"></div>
+      <audio id="bg-music" src="music/song.mp3" loop playsinline></audio>
+      <main class="container">
+        <section class="card">
+
+<h2 class="center">Can we talk about it?</h2>
+
+<div class="images-row">
+  <img src="images/kofo1.jpg" alt="Kofo memory 1" />
+  <img src="images/kofo2.jpg" alt="Kofo memory 2" />
+  <img src="images/kofo3.jpg" alt="Kofo memory 3" />
+</div>
+
+<p class="center">
+You carry warmth without noise, strength without display. Your kindness listens.
+Your humor heals. Your honesty steadies rooms. These are quiet gifts, and they
+matter.
+</p>
+
+<div class="center reaction" id="reaction"></div>
+
+<div class="btn-row">
+  <button onclick="yes()">Yes 😊</button>
+  <button class="secondary" onclick="no()">No 😔</button>
+</div>
+
+<script>
+function yes() {
+  const r = document.getElementById('reaction');
+  r.textContent = '😊';
+  const p = document.createElement('p');
+  p.className = 'center';
+  p.textContent = 'I am really glad.';
+  r.after(p);
+  setTimeout(() => window.location.href = 'yes.html', 900);
+}
+function no() {
+  const r = document.getElementById('reaction');
+  r.textContent = '😔';
+  const p = document.createElement('p');
+  p.className = 'center';
+  p.textContent = 'It is fine. I’m sorry.';
+  r.after(p);
+  setTimeout(() => window.location.href = 'thanks.html', 900);
+}
+</script>
+
+        </section>
+      </main>
+      <div class="footer">Emerald moments, softly rising.</div>
+      <script src="js/main.js"></script>
+    </body>
+    </html>
